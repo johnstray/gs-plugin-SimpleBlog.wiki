@@ -1,0 +1,1 @@
+This document will describe how the functionality can be extended by other plugins, as well as a reference for all the available `exec-action()` and `exec_filter()` functions.
