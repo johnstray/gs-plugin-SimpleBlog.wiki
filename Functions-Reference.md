@@ -1,0 +1,1 @@
+This document will contain the reference and documentation for all the front-end functions available to use in this plugin.
