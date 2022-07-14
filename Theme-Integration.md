@@ -1,0 +1,1 @@
+This document will explain how support for this plugin can be integrated with a theme and it's templates. This is intended for theme developers.
